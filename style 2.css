@@ -1,0 +1,87 @@
+fieldset{
+    border: 2px solid black;
+    padding: 20px 30px 20px 30px;
+    margin: 120px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    width: 40%;
+    height: 100%;
+    text-align: left;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 5px 10px #96bcf5;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    border-style: dashed;    
+
+
+
+}
+body{
+    background-color: rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin-top: 10%;
+
+
+}
+input[type=text], input[type=password], input[type=email] ,input[age]  ,select, textarea , input[type=tel], input[type=file] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    border-radius: 10px;
+    font-size: 18px;
+}
+input[type=submit] {
+    background-color: #4CAF50;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 10px;
+    transition-duration: 0.4s;
+}
+input[type=submit]:hover {
+   background-color: white; 
+    color: black; 
+    border: 2px solid #4CAF50;
+}
+input[type=reset] {
+     background-color: #4CAF50;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    border-radius: 10px;
+}
+input[type=reset]:hover {
+   background-color: white; 
+    color: black; 
+    border: 2px solid #4CAF50;
+}
+
+#footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: white;
+    bottom: 0;
+    width: 100%;
+    margin-top: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 70px;
+    color: #333;
+    margin-bottom: 20px;
+}
